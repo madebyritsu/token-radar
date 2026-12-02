@@ -325,7 +325,14 @@ const VERSIONED = /\s(V\d+(\.\d+)?|v\d+(\.\d+)?|\d+\.\d+)$/;
 const EXCHANGE_NAME = /^(Binance|Coinbase|Bybit|Kraken|Bitget|OKX|Bitfinex|Gemini)\b/;
 /** A whole word that marks a wrapped, staked or bridged product. */
 const WRAPPED_WORD = /\b(wrapped|staked|staking)\b/i;
-/** Categories the house list leaves out. */
+/** Categories the house list leaves out, as DefiLlama's exact category spellings. The brief
+  names the classes, not the spellings, and the snapshot's own categories settle the edge
+  cases: the house watchlist itself names a 'Restaking' protocol (b14g) and a 'Staking
+  Pool' protocol (Reti Pooling), so those categories are not excluded by the house list —
+  and 'Cross Chain Bridge' (Circle Gateway) is a different category from 'Bridge' and
+  'Canonical Bridge'. The proof is the count: with these sets the board has 198 rows,
+  the size the brief states (40 watchlist + 158 early). A substring test would cut four
+  early rows the brief counts and leave 194. */
 const BRIDGE_CATEGORIES = new Set(['Bridge', 'Canonical Bridge']);
 const STAKING_CATEGORIES = new Set(['Liquid Staking', 'Liquid Restaking', 'Restaked BTC']);
 
