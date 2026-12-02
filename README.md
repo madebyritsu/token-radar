@@ -1,3 +1,7 @@
+[![Build the best token launch radar](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![Rank](https://make.fun/badge/token-radar-01/madebyritsu/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![Reward](https://make.fun/badge/token-radar-01/madebyritsu/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
 # Token Radar — pre-token protocols, valued from their own record
 
 A dashboard for the make.fun bounty **Build the best token launch radar**
